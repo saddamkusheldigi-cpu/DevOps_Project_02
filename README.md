@@ -5,37 +5,8 @@ This project demonstrates deploying a fault-tolerant, scalable web application o
 It is optimized for **AWS Free Tier / zero-cost practice environments** by replacing paid networking components (Transit Gateway, NAT Gateway, and Route 53 Hosted Zones) with free native alternatives while preserving production-grade network isolation.
 
 ---
-<img width="1362" height="761" alt="image" src="https://github.com/user-attachments/assets/a009c4d5-c460-4d8f-8570-0e2f72118240" />
-
-
 ## Architecture Diagram
-
-```text
-                        [ Internet Users ]
-                                |
-                          (HTTP Port 80)
-                                v
-                  +---------------------------+
-                  | Application Load Balancer |  (Public Subnets)
-                  +---------------------------+
-                         /             \
-                        v               v
-             +---------------+     +---------------+
-             | Private EC2 1 |     | Private EC2 2 |  (Auto Scaling Group)
-             | (ap-south-1a) |     | (ap-south-1b) |  (Private Subnets)
-             +---------------+     +---------------+
-                      ^                     ^
-                      |    (VPC Peering)    |
-                      +----------+----------+
-                                 |
-                         (SSH Port 22 / HTTP)
-                                 |
-                  +---------------------------+
-                  |       Bastion Host        |  (Bastion VPC - Public Subnet)
-                  +---------------------------+
-                                 ^
-                                 |
-                        [ DevOps Engineer ]
+<img width="1362" height="761" alt="image" src="https://github.com/user-attachments/assets/a009c4d5-c460-4d8f-8570-0e2f72118240" />
 
 
 Architecture Overview
