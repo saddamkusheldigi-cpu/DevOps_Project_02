@@ -5,6 +5,8 @@ This project demonstrates deploying a fault-tolerant, scalable web application o
 It is optimized for **AWS Free Tier / zero-cost practice environments** by replacing paid networking components (Transit Gateway, NAT Gateway, and Route 53 Hosted Zones) with free native alternatives while preserving production-grade network isolation.
 
 ---
+<img width="1362" height="761" alt="image" src="https://github.com/user-attachments/assets/a009c4d5-c460-4d8f-8570-0e2f72118240" />
+
 
 ## Architecture Diagram
 
